@@ -1,0 +1,76 @@
+.collab-page-container {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 15px;
+  font-family: "Poppins", sans-serif;
+}
+
+.create-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.create-form input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.create-form button {
+  padding: 10px 20px;
+  background: #4facfe;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.create-form button:hover {
+  background: #00f2fe;
+}
+
+.playlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 15px;
+}
+
+.playlist-card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.playlist-card button {
+  padding: 6px 12px;
+  background: #ff6ec4;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: auto;
+}
+
+.playlist-card button:hover {
+  background: #ff4eb4;
+}
+
+.sentiment-badge {
+  display: inline-block;
+  padding: 3px 8px;
+  background: #7873f5;
+  color: white;
+  border-radius: 12px;
+  font-size: 0.8rem;
+}
+
+.song-player {
+  margin-top: 25px;
+}

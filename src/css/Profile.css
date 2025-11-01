@@ -1,0 +1,214 @@
+/* Profile.css */
+
+/* ===== Container ===== */
+.profile-page-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: linear-gradient(135deg, #f9f9f9, #e3e3e3);
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.8s ease-in;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===== Page Title ===== */
+.profile-page-container h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  background: linear-gradient(90deg, #ff6a00, #ee0979);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: slideIn 1s ease-out;
+}
+
+/* ===== Message ===== */
+.message {
+  text-align: center;
+  margin: 0.5rem 0 1rem 0;
+  padding: 0.6rem 1rem;
+  border-radius: 15px;
+  background: #ffe0b2;
+  color: #6a4c00;
+  font-weight: bold;
+  animation: popIn 0.4s ease;
+}
+
+/* ===== Profile Photo Section ===== */
+.profile-photo-section {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.profile-photo {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 4px solid #ff6a00;
+  object-fit: cover;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-photo:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+.upload-controls {
+  margin-top: 0.8rem;
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.upload-controls input[type="file"] {
+  border: 1px solid #ccc;
+  border-radius: 25px;
+  padding: 0.3rem 0.8rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.upload-controls input[type="file"]:hover {
+  border-color: #ff6a00;
+  transform: scale(1.05);
+}
+
+.upload-controls button {
+  padding: 0.4rem 1rem;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(90deg, #ff6a00, #ee0979);
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.upload-controls button:hover {
+  background: #ff8c42;
+  transform: scale(1.05);
+}
+
+/* ===== Stats ===== */
+.user-stats {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.user-stats h3 {
+  margin-bottom: 0.5rem;
+}
+
+.user-stats p {
+  margin: 0.2rem 0;
+  font-weight: 500;
+}
+
+/* ===== Sections ===== */
+.section {
+  margin-bottom: 2rem;
+}
+
+.section h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.8rem;
+  color: #ff6a00;
+}
+
+/* ===== Lists ===== */
+.section ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.section ul li {
+  padding: 0.5rem 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+  animation: slideUp 0.6s ease;
+}
+
+.section ul li button {
+  padding: 0.3rem 0.6rem;
+  border: none;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #ff6a00, #ee0979);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.section ul li button:hover {
+  background: #ffc87f;
+  transform: scale(1.05);
+}
+
+/* ===== Playlists ===== */
+.section > div {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 15px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+  margin-bottom: 1rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.section > div:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== Music Player ===== */
+.song-player {
+  margin-top: 1rem;
+  animation: fadeIn 0.6s ease;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  0% {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes popIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

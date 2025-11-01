@@ -1,0 +1,175 @@
+/* Recommend.css */
+
+/* ===== Container ===== */
+.recommend-container {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 1rem 1.5rem;
+  background: linear-gradient(135deg, #fdfbfb, #ebedee);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.8s ease-in;
+}
+
+/* ===== Title ===== */
+.recommend-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  background: linear-gradient(90deg, #ff6a00, #ee0979);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: slideIn 1s ease-out;
+}
+
+/* ===== Form ===== */
+.recommend-form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.recommend-form input {
+  padding: 12px;
+  width: 100%;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  transition: border 0.2s;
+}
+
+.recommend-form input:focus {
+  border: 2px solid #ff6a00;
+  outline: none;
+}
+
+.recommend-form button {
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  border: none;
+  background: linear-gradient(90deg, #ff6a00, #ee0979);
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.recommend-form button:hover {
+  background: #ff8c42;
+  transform: scale(1.05);
+}
+
+/* ===== Emoji Bar ===== */
+.emoji-bar {
+  display: flex;
+  justify-content: center;
+  gap: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+.emoji-button {
+  font-size: 1.6rem;
+  padding: 0.5rem;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.emoji-button:hover {
+  transform: scale(1.4);
+  filter: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.25));
+}
+
+.emoji-selected {
+  transform: scale(1.5);
+  filter: drop-shadow(0 5px 6px rgba(255, 106, 0, 0.6));
+}
+
+/* ===== Face Detect Button ===== */
+.detect-face-btn {
+  display: block;
+  margin: 0.8rem auto 1rem;
+  padding: 0.5rem 1rem;
+  background: #ffb347;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.detect-face-btn:hover {
+  background: linear-gradient(90deg, #ff6a00, #ee0979);
+  transform: scale(1.05);
+}
+
+/* ===== Message Box ===== */
+.message-box {
+  text-align: center;
+  margin: 1rem 0;
+  padding: 0.6rem 1rem;
+  border-radius: 15px;
+  background: #ffe0b2;
+  color: #6a4c00;
+  font-weight: bold;
+  animation: popIn 0.4s ease;
+}
+
+/* ===== Song Player & List ===== */
+.song-player {
+  margin: 1rem 0;
+  animation: fadeIn 0.6s ease;
+}
+
+.song-list {
+  margin-top: 1rem;
+  animation: slideUp 0.6s ease;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  0% {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes popIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

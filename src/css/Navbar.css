@@ -1,0 +1,84 @@
+/* 🌈 Navbar Base */
+nav {
+  backdrop-filter: blur(6px);
+}
+
+/* Desktop Links */
+.nav-links a {
+  color: white !important;
+  text-decoration: none;
+  font-size: 1.05rem;
+  font-weight: 500;
+  transition: 0.3s ease;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.nav-links a:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.05);
+}
+
+/* 🎯 Logout Button Improve */
+button {
+  transition: 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* 🍔 Hamburger style */
+.hamburger span {
+  width: 26px !important;
+  height: 3px !important;
+  background: #fff;
+  display: block;
+  border-radius: 5px;
+  transition: 0.4s;
+}
+
+/* 📱 Mobile Menu */
+.mobile-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 18px 22px;
+  animation: slideDown 0.35s ease forwards;
+  border-radius: 0 0 12px 12px;
+}
+
+.mobile-menu a {
+  font-size: 1.1rem;
+  padding: 8px;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.mobile-menu a:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: translateX(5px);
+}
+
+/* ✨ Slide Animation */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 📱 RESPONSIVE FIX */
+@media (max-width: 768px) {
+  nav {
+    height: 65px;
+  }
+
+  .logo {
+    font-size: 1.5rem !important;
+  }
+}
